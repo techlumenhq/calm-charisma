@@ -1,305 +1,356 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Calm Charisma Playbook — What to Say in the Moments That Matter</title>
-<meta name="description" content="50 real situations, the exact words to say, and why they work. Plus a workbook, cheat sheets, a 7-day reset and 100 ready-to-use lines.">
+<meta name="description" content="You don't need a new personality. You need the sentence ready before the moment arrives. 50 situations, 100 ready-to-use lines, and a 7-day reset — one calm bundle.">
+<link rel="icon" type="image/jpeg" href="persona.jpg">
+<link rel="preload" as="image" href="persona.jpg">
 <meta property="og:title" content="The Calm Charisma Playbook — What to Say in the Moments That Matter">
-<meta property="og:description" content="50 real situations. The exact words. And why they work. 5 PDFs, 32 pages, instant download.">
+<meta property="og:description" content="50 situations, 100 ready-to-use lines, and a 7-day reset. Prepare the words before the moment arrives.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://techlumenhq.github.io/calm-charisma/">
 <meta property="og:image" content="https://techlumenhq.github.io/calm-charisma/whop-1-cover.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/jpeg" href="persona.jpg">
-<link rel="preload" as="image" href="persona.jpg">
 <style>
   :root{
-    --ink:#1B1E22; --ink2:#23272B; --gold:#C9A227; --gold2:#E4C65B;
-    --cream:#F7F3EC; --paper:#FFFDF8; --grey:#5C6066; --line:#E5DCC8;
+    --bg:#141517; --bg2:#1b1d20; --card:#202226; --line:#2e3036;
+    --ink:#f2efe9; --muted:#b8b4ab; --gold:#c9a45c; --gold-ink:#16130c;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);
-       line-height:1.65;padding-bottom:78px}
-  .sans{font-family:Helvetica,Arial,sans-serif}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65;font-size:18px}
   .wrap{max-width:760px;margin:0 auto;padding:0 22px}
-
-  /* ---------- HERO ---------- */
-  .hero{background:radial-gradient(120% 90% at 50% 0%,#2E3339 0%,var(--ink) 62%);
-        color:#F3EFE4;text-align:center;padding:54px 22px 46px;position:relative;overflow:hidden}
-  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
-        background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-  .eyebrow{font-family:Helvetica,Arial,sans-serif;letter-spacing:.34em;font-size:11px;
-        text-transform:uppercase;color:var(--gold2)}
-  .hero h1{font-size:clamp(32px,7.4vw,52px);line-height:1.14;font-weight:normal;margin:16px auto 14px;max-width:640px}
-  .hero h1 em{color:var(--gold2);font-style:italic}
-  .hero .sub{font-size:clamp(16px,3.8vw,19px);color:#CFC9B8;max-width:560px;margin:0 auto}
-  .portrait{width:190px;height:190px;object-fit:cover;object-position:top;border-radius:50%;
-        border:3px solid var(--gold);margin:30px auto 8px;display:block;
-        box-shadow:0 18px 44px rgba(0,0,0,.5)}
-  .portrait-cap{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.22em;
-        text-transform:uppercase;color:#9B9584}
-  .cta{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));
-        color:#1c1c1c;font-family:Helvetica,Arial,sans-serif;font-weight:bold;font-size:18px;
-        padding:17px 38px;border-radius:10px;text-decoration:none;margin-top:28px;
-        box-shadow:0 10px 26px rgba(201,162,39,.35);transition:transform .15s ease}
-  .cta:hover{transform:translateY(-2px)}
-  .cta-note{font-family:Helvetica,Arial,sans-serif;font-size:13px;margin-top:12px;color:#9B9584}
-  .hero .cta-note{color:#A8A291}
-
-  /* ---------- STATS ---------- */
-  .stats{display:flex;justify-content:center;gap:0;background:var(--paper);
-        border-bottom:1px solid var(--line)}
-  .stat{flex:1;max-width:190px;text-align:center;padding:20px 6px}
-  .stat + .stat{border-left:1px solid var(--line)}
-  .stat b{display:block;font-size:30px;color:var(--ink);font-weight:normal}
-  .stat span{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.16em;
-        text-transform:uppercase;color:var(--grey)}
-
-  /* ---------- SECTIONS ---------- */
-  section{padding:52px 0 8px}
-  .kicker{font-family:Helvetica,Arial,sans-serif;letter-spacing:.3em;font-size:11px;
-        text-transform:uppercase;color:var(--gold);text-align:center}
-  h2{font-size:clamp(26px,5.6vw,36px);font-weight:normal;text-align:center;line-height:1.25;margin:12px 0 18px}
-  .lead{font-size:18px;text-align:center;max-width:600px;margin:0 auto;color:#3A3E44}
-  p.body{font-size:17px;margin:0 auto 16px;max-width:620px;color:#33373D}
-  .rule{width:64px;height:2px;background:var(--gold);margin:26px auto;border:none}
-
-  .cards{display:grid;grid-template-columns:1fr;gap:14px;margin:28px 0 8px}
-  @media(min-width:620px){.cards{grid-template-columns:1fr 1fr}}
-  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;
-        box-shadow:0 4px 16px rgba(27,30,34,.05)}
-  .card .no{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--gold);
-        text-transform:uppercase}
-  .card h3{font-size:20px;font-weight:normal;margin:8px 0 6px}
-  .card p{font-size:15.5px;color:var(--grey)}
-
-  /* ---------- EXAMPLE ---------- */
-  .example{background:var(--ink2);color:#EFE9D8;border-radius:18px;padding:34px 28px;margin:30px 0 8px;
-        box-shadow:0 16px 40px rgba(27,30,34,.22)}
-  .example .kicker{text-align:left}
-  .example h3{font-size:24px;font-weight:normal;margin:10px 0 18px}
-  .say{border-left:3px solid #8A4B3A;padding:4px 0 4px 16px;margin:14px 0;color:#D8CFC0}
-  .say.good{border-left-color:var(--gold)}
-  .say .tag{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.22em;
-        text-transform:uppercase;display:block;margin-bottom:3px}
-  .say .tag.bad{color:#D08A73}.say .tag.good{color:var(--gold2)}
-  .say .line{font-size:20px;font-style:italic;color:#FFFDF8}
-  .example .why{font-size:16px;color:#CFC9B8;margin-top:16px}
-
-  /* ---------- GALLERY ---------- */
-  .gallery{display:grid;gap:16px;margin:28px 0 8px}
-  .gallery img{width:100%;border-radius:14px;border:1px solid var(--line);
-        box-shadow:0 8px 24px rgba(27,30,34,.08)}
-
-  /* ---------- PRICE ---------- */
-  .price-card{background:var(--paper);border:1.5px solid var(--gold);border-radius:18px;
-        padding:38px 28px;text-align:center;margin:30px 0 8px;
-        box-shadow:0 18px 44px rgba(201,162,39,.16)}
-  .price-card .was{font-family:Helvetica,Arial,sans-serif;color:var(--grey);font-size:16px}
-  .price-card .now{font-size:64px;line-height:1.05;color:var(--ink)}
-  .price-card .now small{font-size:22px;color:var(--grey)}
-  .includes{text-align:left;max-width:420px;margin:22px auto 6px;list-style:none}
-  .includes li{padding:9px 0 9px 34px;position:relative;font-size:16.5px;border-bottom:1px dashed var(--line)}
-  .includes li:last-child{border-bottom:none}
-  .includes li::before{content:"✓";position:absolute;left:4px;color:var(--gold);font-weight:bold}
-  .trust{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;
-        font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:var(--grey);margin-top:20px}
-
-  /* ---------- FAQ ---------- */
-  .faq{margin:26px 0 8px}
-  .faq details{background:var(--paper);border:1px solid var(--line);border-radius:12px;
-        padding:18px 22px;margin-bottom:12px}
-  .faq summary{font-size:17.5px;cursor:pointer;list-style:none}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";float:right;color:var(--gold);font-size:22px;line-height:1}
-  .faq details[open ] summary::after{content:"–"}
-  .faq p{margin-top:12px;font-size:16px;color:#3A3E44}
-
-  .final{background:radial-gradient(120% 100% at 50% 0%,#2E3339 0%,var(--ink) 65%);
-        color:#F3EFE4;text-align:center;padding:56px 22px 60px;margin-top:56px}
-  .final h2{color:#FFFDF8}
-  .final p{color:#CFC9B8;max-width:540px;margin:0 auto;font-size:17px}
-
-  footer{text-align:center;padding:30px 22px 10px;font-family:Helvetica,Arial,sans-serif;
-        font-size:13px;color:var(--grey);background:var(--cream)}
-
-  .sticky-bar{position:fixed;left:0;right:0;bottom:0;background:rgba(27,30,34,.97);color:#fff;
-    display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;z-index:50;
-    border-top:2px solid var(--gold)}
-  .sticky-bar .p{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#CFC9B8}
-  .sticky-bar .p b{font-size:21px;color:var(--gold2)}
-  .sticky-bar a{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1c1c;
-    font-family:Helvetica,Arial,sans-serif;font-weight:bold;padding:13px 24px;border-radius:9px;
-    text-decoration:none;font-size:16px;white-space:nowrap}
+  section{padding:64px 0}
+  section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.15;font-weight:600}
+  h2{font-size:clamp(27px,4.5vw,38px);line-height:1.25;font-weight:600;margin-bottom:18px}
+  h3{font-size:21px;margin-bottom:8px}
+  p{margin-bottom:16px;color:var(--ink)}
+  .muted{color:var(--muted)}
+  em{color:var(--gold);font-style:italic}
+  .eyebrow{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+  .hero{text-align:center;padding:84px 0 64px}
+  .hero img.portrait{width:168px;height:168px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);margin-bottom:30px}
+  .hero p.lead{font-size:21px;color:var(--muted);max-width:620px;margin:22px auto 34px}
+  .cta{display:inline-block;background:var(--gold);color:var(--gold-ink);font-family:Helvetica,Arial,sans-serif;
+       font-weight:700;font-size:18px;text-decoration:none;padding:17px 38px;border-radius:999px}
+  .cta:hover{filter:brightness(1.08)}
+  .cta-note{font-family:Helvetica,Arial,sans-serif;font-size:14px;color:var(--muted);margin-top:14px}
+  .scene{border-left:3px solid var(--gold);padding:6px 0 6px 24px;margin:28px 0;font-size:20px}
+  .scene .label{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:10px}
+  .domino{background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:34px 32px;text-align:center}
+  .domino p.big{font-size:clamp(22px,4vw,29px);line-height:1.4;margin:0}
+  .belief{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin-bottom:22px}
+  .belief .false{font-family:Helvetica,Arial,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .belief .false b{color:var(--ink);text-transform:none;letter-spacing:0;font-size:19px;font-family:Georgia,serif}
+  .stack-item{display:flex;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-bottom:16px}
+  .stack-item .num{font-family:Helvetica,Arial,sans-serif;font-weight:700;color:var(--gold);font-size:15px;
+                   border:1px solid var(--gold);border-radius:50%;width:38px;height:38px;flex:0 0 38px;
+                   display:flex;align-items:center;justify-content:center;margin-top:4px}
+  .stack-item .meta{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .stack-item p{margin:0;color:var(--muted)}
+  .stack-item p b{color:var(--ink)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:30px}
+  .gallery img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:640px){.cols{grid-template-columns:1fr}.stack-item{flex-direction:column;gap:12px}}
+  .col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .col ul{list-style:none}
+  .col li{padding:8px 0 8px 28px;position:relative;color:var(--muted)}
+  .col li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+  .col.no li::before{content:"✕";color:#8a8578}
+  .price-card{background:var(--card);border:1.5px solid var(--gold);border-radius:18px;padding:40px 34px;text-align:center}
+  .price-card ul{list-style:none;text-align:left;max-width:480px;margin:0 auto 26px}
+  .price-card li{padding:7px 0 7px 30px;position:relative;color:var(--muted)}
+  .price-card li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+  .price-card li b{color:var(--ink)}
+  .price{font-size:62px;line-height:1.1}
+  .price small{font-size:20px;color:var(--muted)}
+  details{border-bottom:1px solid var(--line);padding:20px 4px}
+  summary{cursor:pointer;font-size:20px;font-weight:600}
+  details p{margin:14px 0 4px;color:var(--muted)}
+  .final{text-align:center}
+  footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:15px;color:var(--muted);text-align:center}
+  footer p{color:var(--muted)}
 </style>
 </head>
 <body>
 
+<!-- ============ HERO: the new opportunity ============ -->
 <header class="hero">
-  <div class="eyebrow">Calm Charisma</div>
-  <h1>What to Say in the <em>Moments That Matter</em></h1>
-  <p class="sub">50 real situations. The exact words. And why they work — so you never walk away thinking of the perfect reply too late.</p>
-  <img class="portrait" src="persona.jpg" alt="The Calm Charisma gentleman">
-  <div class="portrait-cap">Calm words for hard moments</div>
-  <a class="cta" href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get the Playbook Bundle — $23</a>
-  <div class="cta-note">Instant download · 5 PDFs · 32 pages · One-time payment, no subscription</div>
+  <div class="wrap">
+    <img class="portrait" src="persona.jpg" alt="The Calm Charisma gentleman — an AI-generated persona">
+    <p class="eyebrow">Calm Charisma</p>
+    <h1>You don't need a new personality.<br>You need the <em>sentence ready</em> before the moment arrives.</h1>
+    <p class="lead">Most men don't lose the room because they lack intelligence or confidence.
+    They lose it in the first five seconds — improvising under pressure.
+    This is not another "become more confident" program. It's a different vehicle entirely:
+    <b>prepare the words in advance</b>, so the hard moment finds you already armed.</p>
+    <a class="cta" href="#inside">See what's inside</a>
+    <p class="cta-note">50 situations · 100 ready-to-use lines · 5 PDFs, 32 pages</p>
+  </div>
 </header>
 
-<div class="stats">
-  <div class="stat"><b>50</b><span>Situations</span></div>
-  <div class="stat"><b>100</b><span>Ready lines</span></div>
-  <div class="stat"><b>32</b><span>Pages</span></div>
-  <div class="stat"><b>5</b><span>PDFs</span></div>
-</div>
-
-<div class="wrap">
-
-<section>
-  <div class="kicker">The problem</div>
-  <h2>You already know the feeling</h2>
-  <p class="lead">Someone insults you in public. Your boss criticises you in front of everyone. You arrive late, again. Your mind goes blank — and the right words arrive three hours later, in the shower.</p>
-  <hr class="rule">
-  <p class="body">Charisma is not a personality trait. It is preparation. The men who stay calm under pressure are not faster thinkers — they have simply decided, in advance, what to say.</p>
-  <p class="body">This bundle gives you those words, ready before you need them.</p>
+<!-- ============ STORY (labeled scenario) BEFORE EXPLANATION ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Picture this</h2>
+    <div class="scene">
+      <span class="label">A scenario — maybe a familiar one</span>
+      <p>It's 9:04. You're seven minutes late to a meeting that matters. Every head turns.</p>
+      <p>Your mouth starts before your brain does: <i>"Sorry, sorry — traffic was insane, then parking, I swear I left early…"</i></p>
+      <p>Thirty seconds later you're seated, and somehow the lateness is still the main event.
+      Not your work. Not your ideas. The apology.</p>
+      <p>Now replay it. Same door, same heads turning. One prepared sentence:</p>
+      <p><i>"Thanks for your patience. Let's get into it — where did we land?"</i></p>
+      <p>Eight seconds. The work becomes the main event again. Nothing about you changed —
+      not your personality, not your past. You simply had the sentence <b>before</b> you needed it.</p>
+    </div>
+    <p>That gap — between improvising under pressure and speaking from preparation —
+    is where respect is quietly won and lost: in meetings, negotiations, arguments,
+    dates, and family dinners. This bundle exists to close that gap.</p>
+  </div>
 </section>
 
+<!-- ============ THE BIG DOMINO ============ -->
 <section>
-  <div class="kicker">Inside the bundle</div>
-  <h2>Five tools. One calm voice.</h2>
-  <div class="cards">
-    <div class="card">
-      <div class="no">01 · The Playbook</div>
-      <h3>50 situations, word for word</h3>
-      <p>Work, negotiation, conflict, dating, family and awkward social moments. For each: what not to say, what to say instead, and why it works.</p>
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">The one idea underneath everything</p>
+    <div class="domino">
+      <p class="big">Calm is not a personality trait you were born with or without.
+      <em>Calm is what preparation sounds like.</em>
+      Have the sentence ready before the moment, and confidence stops being something
+      you wait to feel — it becomes something you rehearse.</p>
     </div>
-    <div class="card">
-      <div class="no">02 · The Workbook</div>
-      <h3>Make the words yours</h3>
-      <p>20 guided exercises that turn reading into reflex — including your own personal playbook of ten lines.</p>
+    <p style="margin-top:26px">If that's true, you don't need to fix yourself first.
+    You need fifty moments, mapped in advance, with the exact words for each —
+    and a short daily practice that makes them yours. That is precisely what this bundle is.</p>
+  </div>
+</section>
+
+<!-- ============ THREE FALSE BELIEFS ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Three beliefs that keep good men tongue-tied</h2>
+
+    <div class="belief">
+      <p class="false">False belief № 1 — about the method<br><b>"I need to become confident first. Then the right words will come."</b></p>
+      <p>It works the other way around. Confidence is usually the <i>result</i> of a moment handled well —
+      and moments are handled well when the words were chosen beforehand, in calm, not invented in panic.
+      Waiting to feel confident before preparing is like waiting to feel fit before training.
+      Prepare the sentence, survive the moment, and the feeling follows the evidence.</p>
     </div>
-    <div class="card">
-      <div class="no">03 · Cheat Sheets</div>
-      <h3>10 cards for your pocket</h3>
-      <p>The essential lines on printable cards. Keep one in your wallet, one on your desk.</p>
+
+    <div class="belief">
+      <p class="false">False belief № 2 — about yourself<br><b>"I'm just not a smooth talker. Some men are born with it."</b></p>
+      <p>The men who sound effortless are rarely improvising. They are running patterns —
+      short sentences, no groveling, no accusation, then silence. Patterns can be learned,
+      and quiet men often learn them best: you already think before you speak.
+      This bundle doesn't ask you to become loud, charming, or someone else.
+      It gives your natural restraint the exact words it has been missing.</p>
     </div>
-    <div class="card">
-      <div class="no">04 · 7-Day Reset</div>
-      <h3>One small shift per day</h3>
-      <p>A gentle week of practice: one idea, one exercise, one line to carry with you each day.</p>
-    </div>
-    <div class="card">
-      <div class="no">05 · Scripts Vault</div>
-      <h3>100 lines, ready to use</h3>
-      <p>Refusals, boundaries, apologies without weakness, compliments, negotiations, elegant exits — organised by moment.</p>
-    </div>
-    <div class="card">
-      <div class="no">Instant access</div>
-      <h3>Yours in one minute</h3>
-      <p>Download immediately after checkout. Read on your phone, tablet or computer. Yours forever.</p>
+
+    <div class="belief">
+      <p class="false">False belief № 3 — about your circumstances<br><b>"My boss / my partner / my situation is too difficult. Nothing I say will land."</b></p>
+      <p>You can't control the room. You were never meant to. You control one thing:
+      your first sentence. A clean first sentence changes what the room does next —
+      it lowers voices, buys you time, and marks you as the composed man, whatever happens after.
+      And it doesn't take months: the reset inside is seven days, one small shift per day,
+      built for men with jobs and lives.</p>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="example">
-    <div class="kicker">A taste of the Playbook</div>
-    <h3>Situation: you arrive late</h3>
-    <div class="say">
-      <span class="tag bad">Don't say</span>
-      <span class="line">“Sorry I'm late.”</span>
+<!-- ============ THE STACK ============ -->
+<section id="inside">
+  <div class="wrap">
+    <h2>Five tools. One calm voice — yours.</h2>
+    <p class="muted" style="margin-bottom:30px">Not a 300-page theory book you'll never finish.
+    A working kit: read it once, then keep it on your phone and glance before you walk in.</p>
+
+    <div class="stack-item">
+      <div class="num">1</div>
+      <div>
+        <p class="meta">The Playbook · 11 pages</p>
+        <h3>50 situations, word for word</h3>
+        <p>Work &amp; meetings, negotiation &amp; money, conflict &amp; insult, dating, family, awkward social moments.
+        Each one: <b>the moment, what not to say and why it costs you, the exact sentence to say instead</b>,
+        the principle underneath, and a softer or firmer version for a different temperature in the room.</p>
+      </div>
     </div>
-    <div class="say good">
-      <span class="tag good">Say this instead</span>
-      <span class="line">“Thank you for waiting. Let's begin.”</span>
+
+    <div class="stack-item">
+      <div class="num">2</div>
+      <div>
+        <p class="meta">The Workbook · 7 pages</p>
+        <h3>20 exercises that make the words yours</h3>
+        <p>Reading isn't rehearsing. <b>Twenty short written drills</b> — your five hardest moments,
+        the apology audit, the interruption drill, your raise on paper — turn borrowed sentences
+        into reflexes you can actually reach for under pressure.</p>
+      </div>
     </div>
-    <p class="why"><strong style="color:#E4C65B">Why it works:</strong> an apology makes the other person manage your guilt — and makes you look small. Gratitude respects their time, closes the subject, and moves the room forward. Composure earns respect.</p>
+
+    <div class="stack-item">
+      <div class="num">3</div>
+      <div>
+        <p class="meta">Cheat Sheets · 3 pages</p>
+        <h3>10 pocket cards for hard moments</h3>
+        <p>The meeting, the negotiation, the insult, the date, the boundary, the apology…
+        <b>Printable cards</b> for your wallet, desk, and phone: the moment, the sentence, the golden rule.
+        Glance before you walk in. That's the whole ritual.</p>
+      </div>
+    </div>
+
+    <div class="stack-item">
+      <div class="num">4</div>
+      <div>
+        <p class="meta">The 7-Day Reset · 4 pages</p>
+        <h3>One week to a quieter, stronger voice</h3>
+        <p>Seven days, one shift per day: slow down, stop apologizing for existing, say less and mean more,
+        the clean no. <b>A realistic on-ramp</b> if you don't know where to start — by day seven
+        you'll know exactly which moments to keep practicing.</p>
+      </div>
+    </div>
+
+    <div class="stack-item">
+      <div class="num">5</div>
+      <div>
+        <p class="meta">The Scripts Vault · 7 pages</p>
+        <h3>100 lines, ready to use</h3>
+        <p>Ten categories — saying no, boundaries, apologizing without weakness, compliments,
+        asking for what you want, negotiation, calming a heated moment, and more.
+        <b>Searchable on your phone</b> before the meeting, the date, or the difficult call.</p>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <img src="whop-1-cover.jpg" alt="The Calm Charisma Playbook bundle cover" loading="lazy">
+      <img src="whop-2-inside-v3.jpg" alt="Inside the bundle: Playbook, Workbook, Cheat Sheets, 7-Day Reset, Scripts Vault" loading="lazy">
+      <img src="whop-3-example.jpg" alt="Example situation from the Playbook" loading="lazy">
+    </div>
   </div>
 </section>
 
-<section>
-  <div class="kicker">See it</div>
-  <h2>What you receive</h2>
-  <div class="gallery">
-    <img src="whop-1-cover.jpg" alt="The Calm Charisma Playbook bundle cover" loading="lazy">
-    <img src="whop-2-inside-v3.jpg" alt="Inside the bundle: Playbook, Workbook, Cheat Sheets, 7-Day Reset, Scripts Vault" loading="lazy">
-    <img src="whop-3-example.jpg" alt="Example situation from the Playbook" loading="lazy">
+<!-- ============ FOR / NOT FOR ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Who this is for — and who it isn't</h2>
+    <div class="cols">
+      <div class="col">
+        <h3>This is for you if…</h3>
+        <ul>
+          <li>You replay conversations at night, thinking of what you <i>should</i> have said.</li>
+          <li>You're competent at your work but undersell yourself in the room.</li>
+          <li>You over-apologize, over-explain, or go silent when it matters.</li>
+          <li>You want exact words, not motivational speeches.</li>
+          <li>You'll spend ten minutes rehearsing before a moment that counts.</li>
+        </ul>
+      </div>
+      <div class="col no">
+        <h3>This is not for you if…</h3>
+        <ul>
+          <li>You're looking for manipulation tricks or pickup lines. There are none here.</li>
+          <li>You want a guarantee that people will obey, promote, or desire you. No honest product can promise that.</li>
+          <li>You won't practice at all. Sentences become reflexes only through use.</li>
+          <li>You want a live coach or a community. This is a self-paced bundle of PDFs.</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- ============ PRICE — only after the stack ============ -->
 <section>
-  <div class="kicker">Who this is for</div>
-  <h2>For the man who thinks<br>before he speaks</h2>
-  <p class="body">If you replay conversations in your head, freeze when put on the spot, over-explain, apologise too much, or say yes when you mean no — this was written for you.</p>
-  <p class="body">No shouting. No manipulation tricks. No “alpha” theatre. Just calm, precise words that protect your dignity and earn quiet respect.</p>
-</section>
-
-<section>
-  <div class="price-card">
-    <div class="kicker">The complete bundle</div>
-    <p class="was" style="margin-top:14px">Comparable guides sell for <s>$47</s></p>
-    <div class="now">$23 <small>one time</small></div>
-    <ul class="includes">
-      <li>The Playbook — 50 situations</li>
-      <li>The Workbook — 20 exercises</li>
-      <li>Cheat Sheets — 10 pocket cards</li>
-      <li>7-Day Reset</li>
-      <li>Scripts Vault — 100 ready lines</li>
-      <li>Instant download, yours forever</li>
-    </ul>
-    <a class="cta" href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get Instant Access</a>
-    <div class="cta-note" style="color:#5C6066">Secure checkout · Delivered immediately after payment</div>
-    <div class="trust"><span>🔒 Secure checkout</span><span>⚡ Instant download</span><span>🛡️ 14-day guarantee</span><span>♾️ Yours forever</span></div>
+  <div class="wrap">
+    <div class="price-card">
+      <p class="eyebrow">Everything, in one bundle</p>
+      <ul>
+        <li><b>The Playbook</b> — 50 situations with exact sentences (11 pages)</li>
+        <li><b>The Workbook</b> — 20 rehearsal exercises (7 pages)</li>
+        <li><b>Cheat Sheets</b> — 10 printable pocket cards (3 pages)</li>
+        <li><b>The 7-Day Reset</b> — one shift per day (4 pages)</li>
+        <li><b>The Scripts Vault</b> — 100 ready-to-use lines (7 pages)</li>
+      </ul>
+      <p class="price">$23 <small>one time</small></p>
+      <p class="muted">Instant download via Whop. Yours to keep, read on your phone.
+      No subscription, nothing renews.</p>
+      <a class="cta" href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get the Playbook Bundle</a>
+      <p class="cta-note">Secure checkout on Whop · 5 PDFs · 32 pages</p>
+    </div>
   </div>
 </section>
 
-<section>
-  <div class="kicker">Questions</div>
-  <h2>Before you decide</h2>
-  <div class="faq">
+<!-- ============ FAQ ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Before you decide</h2>
+
     <details>
-      <summary>How do I receive the bundle?</summary>
-      <p>Immediately after checkout you get access to all 5 PDFs to download. No waiting, no shipping — it is a digital product.</p>
+      <summary>Is the gentleman in the videos a real person?</summary>
+      <p>No — and we'd rather tell you plainly. Calm Charisma is an AI-generated persona,
+      created to deliver one idea consistently: calm words for hard moments.
+      There is no invented life story behind him and no fake testimonials on this page.
+      What you're buying is the material itself — fifty situations, a hundred lines,
+      and the practice system — and that stands or falls on its own usefulness to you.</p>
     </details>
+
+    <details>
+      <summary>What exactly do I receive?</summary>
+      <p>Five PDF files (32 pages total): the Playbook, the Workbook, the Cheat Sheets,
+      the 7-Day Reset, and the Scripts Vault. Delivery is instant through Whop after checkout,
+      and the files are yours to keep and read on any phone, tablet, or computer.</p>
+    </details>
+
     <details>
       <summary>Is this a subscription?</summary>
-      <p>No. One payment of $23, and the bundle is yours forever. Nothing renews.</p>
+      <p>No. One payment of $23. Nothing renews, and there are no upsells required
+      to use what you bought.</p>
     </details>
+
     <details>
-      <summary>What if it is not for me?</summary>
-      <p>You are covered by a 14-day guarantee. If the words do not help you, contact us within 14 days for a refund.</p>
+      <summary>Will this work for me?</summary>
+      <p>Honestly: the sentences work when you use them. Men who rehearse a line before
+      the meeting, the negotiation, or the difficult conversation handle that moment better
+      than men improvising — that part is preparation, not magic. What we can't promise
+      is how any specific person will respond to you, and you should be skeptical of anyone who does.</p>
     </details>
+
     <details>
-      <summary>Do I need to be a native English speaker?</summary>
-      <p>No. The language is clear and simple by design — short lines you can memorise and use, whatever your first language.</p>
+      <summary>I'm not a native English speaker. Is it still for me?</summary>
+      <p>Yes — the sentences are deliberately short and plain, and the principles
+      (shorter is stronger; acknowledge, then move; silence is a sentence too)
+      translate into any language. Many readers adapt the lines into their own tongue.</p>
     </details>
+
     <details>
-      <summary>Will this make me charismatic overnight?</summary>
-      <p>No honest book can promise that. What it does is remove the blank moment: you will know what to say, and with a little practice, saying it becomes natural.</p>
+      <summary>What if it's not for me?</summary>
+      <p>Check the refund terms shown on the Whop checkout page before you buy —
+      those are the terms that apply to your purchase. And if the bundle simply
+      isn't what you expected, the most useful thing you can do is tell us why;
+      this product improves by hearing where it missed.</p>
     </details>
   </div>
 </section>
 
-</div>
-
-<div class="final">
-  <div class="eyebrow">Calm Charisma</div>
-  <h2>The next hard moment<br>is coming either way</h2>
-  <p>Meet it with words you chose in calm — not words you regret in heat.</p>
-  <a class="cta" href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get the Playbook Bundle — $23</a>
-  <div class="cta-note">Instant download · 14-day guarantee</div>
-</div>
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap">
+    <h2>The next hard moment is coming either way.</h2>
+    <p class="muted" style="max-width:560px;margin:0 auto 30px">A meeting, a negotiation, a conversation
+    you've been putting off. You'll improvise — or you'll walk in with the sentence ready.
+    That choice is the whole product.</p>
+    <a class="cta" href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get the Playbook Bundle — $23</a>
+    <p class="cta-note">Instant download · One-time payment · No subscription</p>
+  </div>
+</section>
 
 <footer>
-  Calm Charisma · Calm words for hard moments.<br>
-  This is a digital product. Results depend on practice; no outcome is guaranteed.
+  <div class="wrap">
+    <p>Calm Charisma — calm words for hard moments.</p>
+    <p>The gentleman pictured is an AI-generated persona, disclosed as such.
+    This is a digital product; results depend on practice and no outcome is guaranteed.</p>
+  </div>
 </footer>
-
-<div class="sticky-bar">
-  <div class="p">The Playbook Bundle<br><b>$23</b> <s>$47</s></div>
-  <a href="https://whop.com/instagram-com-2383/the-calm-charisma-playbook-bundle/">Get Instant Access</a>
-</div>
 
 </body>
 </html>
